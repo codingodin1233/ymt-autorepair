@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YMT Auto Repair | Car keys, computer box and repairs in Lucena City</title>
+<meta name="description" content="Car electronics and mechanical repair in Lucena City, Quezon: key and remote programming, computer box (ECU) repair and scanning, warning lights, electrical faults and everyday repairs. Formerly GuilSan Auto Repair.">
+<!-- Concept demo: keep it out of search results until the owner approves it -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/ymt-logo.png">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<!-- Icon set: one stroke weight (1.75), drawn as dashboard warning-light glyphs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.7l1.5 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.5v2.7a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3.5c-4.8 0-8.5 3.5-8.5 8 0 2.4 1 4.5 2.8 6v3l2.8-1.5c.9.3 1.9.4 2.9.4 4.8 0 8.5-3.5 8.5-8s-3.7-7.9-8.5-7.9Z"/><path d="m7.5 13.5 3-3.2 2.2 2.2 3.8-2.2-3 3.2-2.2-2.2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4.5 16.5 20l-4.2-6.3L4 12Z"/><path d="m12.3 13.7 3.4-3.4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m6.5 12.5 3.5 3.5 7.5-8"/></symbol>
+    <symbol id="g-key" viewBox="0 0 24 24"><circle cx="7.5" cy="12" r="4"/><path d="M11.5 12h9M18 12v3M15 12v2"/></symbol>
+    <symbol id="g-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3.5V7M14 3.5V7M10 17v3.5M14 17v3.5M3.5 10H7M3.5 14H7M17 10h3.5M17 14h3.5"/><path d="M10.5 10.5h3v3h-3z"/></symbol>
+    <symbol id="g-engine" viewBox="0 0 24 24"><path d="M3.5 10v5M3.5 12.5h2.5M6 9.5h3V7.5h5.5v2h2l2 2h1.5V10h1.5v6H20v-1.5h-1.5l-2 2.5H9.5L6 14.5Z"/><path d="M9.5 7.5H14"/></symbol>
+    <symbol id="g-battery" viewBox="0 0 24 24"><rect x="3" y="7.5" width="18" height="11.5" rx="1.5"/><path d="M6.5 7.5v-2h3v2M14.5 7.5v-2h3v2M6.5 13h3.5M14 13h3.5M15.75 11.25v3.5"/></symbol>
+    <symbol id="g-fuel" viewBox="0 0 24 24"><path d="M5 20V5.5A1.5 1.5 0 0 1 6.5 4h6A1.5 1.5 0 0 1 14 5.5V20M4 20h11M7.5 8h4"/><path d="M14 10.5h1.5a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 0 3 0V8.5L17.5 6"/></symbol>
+    <symbol id="g-oil" viewBox="0 0 24 24"><path d="M2.5 9.5 6 11v4.5h10l4.5-6-6 1.5H8.5L7 9H3.5"/><path d="M9 9V7.5h3V9M10.5 7.5V6"/><path d="M21.5 14.2c0 .9-.5 1.5-1.1 1.5s-1.1-.6-1.1-1.5c0-.8 1.1-2 1.1-2s1.1 1.2 1.1 2Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="YMT Auto Repair, back to top">
+      <img class="brand-logo" src="assets/img/ymt-logo.png" alt="" width="425" height="286">
+      <span class="brand-name">Auto Repair<span class="brand-sub">Lucena City</span></span>
+    </a>
+    <a class="btn top-cta" data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 8h16"/><path class="l2" d="M4 16h16"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#book">Book a visit</a>
+      <a href="#location">Location &amp; hours</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span data-phone>0915 853 1256</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- ── Hero: the booking ticket is the hero ─────────────────────────── -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <h1 id="hero-title">Car trouble? <span class="em">We find the real fault, then fix it.</span></h1>
+        <p class="lead">Car keys and remotes, computer box (ECU), warning lights, electrical faults and everyday repairs, all in one shop in Lucena City.</p>
+        <div class="btns">
+          <a class="btn btn--lg" data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call <span data-phone>0915 853 1256</span></a>
+          <a class="btn btn--ghost btn--lg" data-messenger href="https://m.me/GuilSanDiagDoctor" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Message us</a>
+        </div>
+        <ul class="facts">
+          <li class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Open Monday to Saturday, 8:00 AM to 5:00 PM</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Old Manila South Road, Red-V, Brgy. Ibabang Dupay, Lucena City · <a class="inline" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=13.9424459,121.6255554" target="_blank" rel="noopener">Get directions</a></span></li>
+        </ul>
+        <p class="formerly">Formerly <strong>GuilSan Auto Repair</strong>. Same shop, same address, new name.</p>
+      </div>
+
+      <!-- Booking ticket: three taps, then a ready-made text or Messenger message -->
+      <form class="ticket" id="book" data-book novalidate aria-labelledby="book-title">
+        <div class="ticket-head">
+          <h2 id="book-title">Book a visit</h2>
+          <p>Takes about a minute. The shop texts back to confirm.</p>
+        </div>
+
+        <fieldset class="step" data-step="problem">
+          <legend><span class="n" aria-hidden="true">1</span>What's the problem?</legend>
+          <div class="chips" data-chips="problem">
+            <label class="chip-opt"><input type="checkbox" name="problem" value="Car key / remote"><span>Car key / remote</span></label>
+            <label class="chip-opt"><input type="checkbox" name="problem" value="Warning light on"><span>Warning light on</span></label>
+            <label class="chip-opt"><input type="checkbox" name="problem" value="Won't start"><span>Won't start</span></label>
+            <label class="chip-opt"><input type="checkbox" name="problem" value="Electrical problem"><span>Electrical</span></label>
+            <label class="chip-opt"><input type="checkbox" name="problem" value="Computer box (ECU)"><span>Computer box (ECU)</span></label>
+            <label class="chip-opt"><input type="checkbox" name="problem" value="Repair / maintenance"><span>Repair / maintenance</span></label>
+            <label class="chip-opt"><input type="checkbox" name="problem" value="Other"><span>Other</span></label>
+          </div>
+          <p class="err" data-err="problem" hidden>Pick at least one, or choose Other.</p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="n" aria-hidden="true">2</span>When can you come in?</legend>
+          <div class="chips chips--days" data-days>
+            <label class="chip-opt"><input type="radio" name="day" value="Any day this week" checked><span>Any day</span></label>
+          </div>
+          <div class="chips chips--time">
+            <label class="chip-opt"><input type="radio" name="time" value="morning (8 AM–12 NN)" checked><span>Morning</span></label>
+            <label class="chip-opt"><input type="radio" name="time" value="afternoon (1–5 PM)"><span>Afternoon</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="step step--opt">
+          <legend><span class="n" aria-hidden="true">3</span>Your car and name <span class="opt">(optional)</span></legend>
+          <div class="fields">
+            <label class="field"><span class="sr">Car make, model and year</span><input type="text" name="car" autocomplete="off" placeholder="Car, e.g. Toyota Vios 2016"></label>
+            <label class="field"><span class="sr">Your name</span><input type="text" name="name" autocomplete="given-name" placeholder="Your name"></label>
+          </div>
+        </fieldset>
+
+        <div class="ticket-actions">
+          <a class="btn btn--lg btn--block" data-send-sms href="sms:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>Send booking by text</a>
+          <div class="alt">
+            <a class="btn btn--ghost btn--block" data-send-fb href="https://m.me/GuilSanDiagDoctor" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Send on Messenger</a>
+            <a class="btn btn--ghost btn--block" data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call instead</a>
+          </div>
+          <p class="toast" data-toast role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Services: the dashboard band ─────────────────────────────────── -->
+  <section class="section dash" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="services-title">What's wrong <span class="em">with your car?</span></h2>
+        <p class="lead">Tap the closest match and we'll add it to your booking.</p>
+      </div>
+
+      <div class="svc-feature">
+        <article class="feat">
+          <div class="feat-photo photo">
+            <!-- PLACEHOLDER photo: see photos.md -->
+            <img src="assets/img/keys.webp" alt="A black flip car key with lock and unlock buttons" loading="lazy" width="1200" height="900">
+          </div>
+          <div class="feat-body">
+            <div class="feat-title"><span class="lamp" aria-hidden="true"><svg><use href="#g-key"/></svg></span><h3>Car keys and remotes</h3></div>
+            <ul class="checklist">
+              <li>Key and remote programming with transponder</li>
+              <li>Smart key cloning and duplication</li>
+              <li>All keys lost? We can still make one</li>
+              <li>Immobilizer programming</li>
+            </ul>
+            <button class="link" type="button" data-pick="Car key / remote">Book a key job<svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M2.5 8h10"/><path class="arw-head" d="M6.5 4l4 4-4 4"/></svg></button>
+          </div>
+        </article>
+        <article class="feat">
+          <div class="feat-photo photo">
+            <!-- PLACEHOLDER photo: see photos.md -->
+            <img src="assets/img/diagnostics.webp" alt="A hand using a car diagnostic tablet plugged into the dashboard" loading="lazy" width="1440" height="648">
+          </div>
+          <div class="feat-body">
+            <div class="feat-title"><span class="lamp" aria-hidden="true"><svg><use href="#g-chip"/></svg></span><h3>Computer box (ECU) and scanning</h3></div>
+            <ul class="checklist">
+              <li>Computer box repair</li>
+              <li>Computer box scanning</li>
+              <li>Module reprogramming</li>
+              <li>Parameter resetting</li>
+            </ul>
+            <button class="link" type="button" data-pick="Computer box (ECU)">Book an ECU check<svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M2.5 8h10"/><path class="arw-head" d="M6.5 4l4 4-4 4"/></svg></button>
+          </div>
+        </article>
+      </div>
+
+      <ul class="lamps" data-lamps>
+        <li>
+          <button class="lamp-card" type="button" data-pick="Warning light on">
+            <span class="lamp" aria-hidden="true"><svg><use href="#g-engine"/></svg></span>
+            <span class="lamp-text"><strong>Warning lights and diagnosis</strong><span>Diagnostic troubleshooting and reset, mechanical troubleshooting</span></span>
+            <svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M2.5 8h10"/><path class="arw-head" d="M6.5 4l4 4-4 4"/></svg>
+          </button>
+        </li>
+        <li>
+          <button class="lamp-card" type="button" data-pick="Electrical problem">
+            <span class="lamp" aria-hidden="true"><svg><use href="#g-battery"/></svg></span>
+            <span class="lamp-text"><strong>Electrical problems</strong><span>Electrical troubleshooting, ABS sensor replacement</span></span>
+            <svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M2.5 8h10"/><path class="arw-head" d="M6.5 4l4 4-4 4"/></svg>
+          </button>
+        </li>
+        <li>
+          <button class="lamp-card" type="button" data-pick="Won't start">
+            <span class="lamp" aria-hidden="true"><svg><use href="#g-fuel"/></svg></span>
+            <span class="lamp-text"><strong>Engine and fuel</strong><span>Carburetor pull-down and repair kit, spark plugs, fuel filter and hose, thermostat</span></span>
+            <svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M2.5 8h10"/><path class="arw-head" d="M6.5 4l4 4-4 4"/></svg>
+          </button>
+        </li>
+        <li>
+          <button class="lamp-card" type="button" data-pick="Repair / maintenance">
+            <span class="lamp" aria-hidden="true"><svg><use href="#g-oil"/></svg></span>
+            <span class="lamp-text"><strong>Maintenance and parts</strong><span>Change oil and oil filter, brake cleaning, side mirrors, parts for sale</span></span>
+            <svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M2.5 8h10"/><path class="arw-head" d="M6.5 4l4 4-4 4"/></svg>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Why YMT ──────────────────────────────────────────────────────── -->
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="wrap why">
+      <div class="why-photo photo">
+        <!-- PLACEHOLDER photo: see photos.md -->
+        <img src="assets/img/workshop.webp" alt="A mechanic working under a car raised on a red lift" loading="lazy" width="1200" height="900">
+      </div>
+      <div class="why-body">
+        <div class="head">
+          <h2 id="why-title">Diagnose first. <span class="em">Pay for the right fix.</span></h2>
+        </div>
+        <ul class="points">
+          <li>
+            <svg class="ic" aria-hidden="true"><use href="#g-engine"/></svg>
+            <div><h3>We check before we replace</h3><p>We scan and troubleshoot to find what's actually wrong, so you don't pay for parts you didn't need.</p></div>
+          </li>
+          <li>
+            <svg class="ic" aria-hidden="true"><use href="#g-chip"/></svg>
+            <div><h3>Electronics and mechanical in one shop</h3><p>Keys, computer box and wiring sit next to engine, fuel and brake work. One stop, no running around.</p></div>
+          </li>
+          <li>
+            <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
+            <div><h3>Same shop, new name</h3><p>GuilSan Auto Repair is now YMT Auto Repair, still on Old Manila South Road in Brgy. Ibabang Dupay.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Location and hours ───────────────────────────────────────────── -->
+  <section class="section band" id="location" aria-labelledby="location-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="location-title">Find us <span class="em">in Ibabang Dupay.</span></h2>
+        <p class="lead">On Old Manila South Road, in the Red-V / Happy Valley area of Lucena City.</p>
+      </div>
+      <div class="loc">
+        <div class="map" data-map><iframe title="Map showing YMT Auto Repair on Old Manila South Road, Lucena City" src="https://maps.google.com/maps?q=13.9424459,121.6255554&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        <div class="loc-side">
+          <div class="card addr">
+            <h3>YMT Auto Repair</h3>
+            <p>Old Manila South Road, Red-V / Happy Valley, Purok Maligaya, Brgy. Ibabang Dupay, Lucena City, Quezon 4301</p>
+            <div class="btns">
+              <a class="btn" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=13.9424459,121.6255554" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Google Maps</a>
+              <a class="btn btn--ghost" data-waze href="https://waze.com/ul?ll=13.9424459,121.6255554&amp;navigate=yes" target="_blank" rel="noopener">Waze<svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M2.5 8h10"/><path class="arw-head" d="M6.5 4l4 4-4 4"/></svg></a>
+            </div>
+          </div>
+          <div class="card hours-card">
+            <h3>Opening hours</h3>
+            <dl class="hours-list">
+              <div><dt>Monday to Saturday</dt><dd>8:00 AM – 5:00 PM</dd></div>
+              <div><dt>Sunday</dt><dd>Closed</dd></div>
+            </dl>
+            <p class="status status--light" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Open Monday to Saturday, 8:00 AM to 5:00 PM</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ──────────────────────────────────────────────────────────── -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <div class="head">
+        <h2 id="faq-title">Questions drivers <span class="em">ask first.</span></h2>
+        <p class="lead">Not here? Text or message us and ask.</p>
+      </div>
+      <div class="qa">
+        <details>
+          <summary>I lost all my car keys. Can you still make one?<svg class="plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="v" d="M8 3v10"/><path d="M3 8h10"/></svg></summary>
+          <p>Yes. All-keys-lost duplication and immobilizer programming are part of what we do. Send us your car's make, model and year so we can tell you what's needed.</p>
+        </details>
+        <details>
+          <summary>How much will it cost?<svg class="plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="v" d="M8 3v10"/><path d="M3 8h10"/></svg></summary>
+          <p>It depends on the car and the problem. Message us the make, model, year and what's happening, and we'll give you a quote.</p>
+        </details>
+        <details>
+          <summary>Do I need to book ahead?<svg class="plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="v" d="M8 3v10"/><path d="M3 8h10"/></svg></summary>
+          <p>Booking lets us get ready for your car, so you wait less. Use <a href="#book">Book a visit</a> above, or call <a data-call href="tel:+639158531256"><span data-phone>0915 853 1256</span></a>.</p>
+        </details>
+        <details>
+          <summary>A warning light is on. Is it safe to drive over?<svg class="plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="v" d="M8 3v10"/><path d="M3 8h10"/></svg></summary>
+          <p>Call us first and tell us which light it is and how the car feels. We'll scan it when you arrive and explain the fix before we start.</p>
+        </details>
+        <details>
+          <summary>Is this the old GuilSan Auto Repair?<svg class="plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="v" d="M8 3v10"/><path d="M3 8h10"/></svg></summary>
+          <p>Yes. It's the same shop on Old Manila South Road in Brgy. Ibabang Dupay, now called YMT Auto Repair.</p>
+        </details>
+        <details>
+          <summary>Are you open on Sundays?<svg class="plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="v" d="M8 3v10"/><path d="M3 8h10"/></svg></summary>
+          <p>No. We're open Monday to Saturday, 8:00 AM to 5:00 PM.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Closing call ─────────────────────────────────────────────────── -->
+  <section class="section cta dash" aria-labelledby="cta-title">
+    <div class="wrap cta-in">
+      <h2 id="cta-title">Car acting up? <span class="em">Book your visit today.</span></h2>
+      <p class="lead">Tell us the problem and pick a day. We'll get it ready.</p>
+      <div class="btns">
+        <a class="btn btn--lg" href="#book"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>Book a visit</a>
+        <a class="btn btn--ghost btn--lg" data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call <span data-phone>0915 853 1256</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img class="foot-logo" src="assets/img/ymt-logo-white.png" alt="YMT" width="425" height="286" loading="lazy">
+      <p>YMT Auto Repair, formerly GuilSan Auto Repair. Car electronics and mechanical repair in Lucena City.</p>
+    </div>
+    <div class="foot-col">
+      <h3>Visit</h3>
+      <p>Old Manila South Road, Red-V, Brgy. Ibabang Dupay, Lucena City, Quezon 4301</p>
+      <p>Mon–Sat 8:00 AM – 5:00 PM · Sunday closed</p>
+    </div>
+    <div class="foot-col">
+      <h3>Contact</h3>
+      <ul class="foot-links">
+        <li><a data-call href="tel:+639158531256"><span data-phone>0915 853 1256</span></a></li>
+        <li data-other-list></li>
+        <li><a data-email href="#">Email us</a></li>
+        <li><a data-fb href="https://www.facebook.com/GuilSanDiagDoctor/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+    <div class="foot-small">
+      <p><strong>Concept demo</strong> by Bayside Digital for YMT Auto Repair. Not the shop's official website. Photos are stock placeholders from Pexels by Shadow Photography, Jose Ricardo Barraza Morachis and Enis Yavuz.</p>
+      <p>© <span data-year>2026</span> YMT Auto Repair</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Phones: the three actions that matter, always one tap away -->
+<nav class="dock" aria-label="Quick actions">
+  <a data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a class="dock-main" href="#book"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>Book</a>
+  <a data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=13.9424459,121.6255554" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+</nav>
+</body>
+</html>

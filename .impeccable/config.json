@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-09T11:01:55.403Z",
+        "reason": "Claude: lamp icon now sits beside the h3 in a flex row (.feat-title), verified in 1440 and 390 screenshots; detector still flags it"
+      }
+    ]
+  }
+}
