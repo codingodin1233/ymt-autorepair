@@ -7,7 +7,7 @@ window.SITE = {
   name: "YMT Auto Repair",
 
   // Main "Call" and "Text" number (promoted on the YMT Facebook page).
-  phone: { show: "0915 853 1256", dial: "+639158531256" },
+  phone: { show: "0919 743 7740", dial: "+639197437740" },
 
   // Older number from 2022 posts: 0948 012 8256. Add it here only after the owner confirms it still works:
   // { show: "0948 012 8256", dial: "+639480128256" }
