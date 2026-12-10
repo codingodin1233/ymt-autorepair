@@ -56,19 +56,32 @@
 
 <main id="content">
 
-  <!-- ── Hero: the booking ticket is the hero ─────────────────────────── -->
-  <section class="hero" id="top" aria-labelledby="hero-title">
+  <!-- ── Hero: the workshop photo with the shop's name on the signs ────── -->
+  <section class="hero-photo" id="top" aria-labelledby="hero-title">
+    <picture class="hero-img">
+      <source media="(max-width: 980px), (max-aspect-ratio: 5/4)" srcset="assets/img/hero-m.webp" width="1080" height="792">
+      <img src="assets/img/hero-1920.webp" srcset="assets/img/hero-1280.webp 1280w, assets/img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="A car raised on a lift in a bright workshop, under hanging YMT Auto Repair signs" fetchpriority="high">
+    </picture>
+    <div class="wrap hero-copy">
+      <h1 id="hero-title">Car trouble? <span class="em">We find the real fault, then fix it.</span></h1>
+      <p class="lead">Car keys and remotes, computer box (ECU), warning lights, electrical faults and everyday repairs, all in one shop in Lucena City.</p>
+      <div class="btns">
+        <a class="btn btn--lg" href="#book">Book a visit<svg class="arw" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arw-line" d="M3 8h9"/><path class="arw-head" d="m7 3.5 4.5 4.5L7 12.5"/></svg></a>
+        <a class="btn btn--ghost btn--lg" data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call <span data-phone>0915 853 1256</span></a>
+      </div>
+      <p class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Open Monday to Saturday, 8:00 AM to 5:00 PM</span></p>
+    </div>
+  </section>
+
+  <!-- ── Booking: right under the hero, three taps to a ready-made text ── -->
+  <section class="hero" aria-labelledby="book-title">
     <div class="wrap hero-in">
-      <div class="hero-copy">
-        <h1 id="hero-title">Car trouble? <span class="em">We find the real fault, then fix it.</span></h1>
-        <p class="lead">Car keys and remotes, computer box (ECU), warning lights, electrical faults and everyday repairs, all in one shop in Lucena City.</p>
-        <div class="btns">
-          <a class="btn btn--lg" data-call href="tel:+639158531256"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call <span data-phone>0915 853 1256</span></a>
-          <a class="btn btn--ghost btn--lg" data-messenger href="https://m.me/GuilSanDiagDoctor" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Message us</a>
-        </div>
+      <div class="visit">
+        <h2 class="visit-title">Or just drop by. <span class="em">We're on Old Manila South Road.</span></h2>
         <ul class="facts">
-          <li class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Open Monday to Saturday, 8:00 AM to 5:00 PM</span></li>
           <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Old Manila South Road, Red-V, Brgy. Ibabang Dupay, Lucena City · <a class="inline" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=13.9424459,121.6255554" target="_blank" rel="noopener">Get directions</a></span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Monday to Saturday, 8:00 AM to 5:00 PM</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Prefer Facebook? <a class="inline" data-messenger href="https://m.me/GuilSanDiagDoctor" target="_blank" rel="noopener">Message us on Messenger</a></span></li>
         </ul>
         <p class="formerly">Formerly <strong>GuilSan Auto Repair</strong>. Same shop, same address, new name.</p>
       </div>
@@ -331,7 +344,7 @@
       </ul>
     </div>
     <div class="foot-small">
-      <p><strong>Concept demo</strong> by Bayside Digital for YMT Auto Repair. Not the shop's official website. Photos are stock placeholders from Pexels by Shadow Photography, Jose Ricardo Barraza Morachis and Enis Yavuz.</p>
+      <p><strong>Concept demo</strong> by Bayside Digital for YMT Auto Repair. Not the shop's official website. Photos are stock placeholders from Pexels by Artem Podrez, Shadow Photography, Jose Ricardo Barraza Morachis and Enis Yavuz; the YMT signs in the top photo were added for this demo.</p>
       <p>© <span data-year>2026</span> YMT Auto Repair</p>
     </div>
   </div>
